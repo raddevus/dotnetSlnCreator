@@ -1,10 +1,10 @@
 Usage:
 1. Start the script on your system and it will query you for FolderName / Project name
 
-Give a directory name to create:
-test1
-Please provide the template project type you'd like to create
-console
+Give a directory name to create:<br>
+test1<br>
+Please provide the template project type you'd like to create<br>
+console<br>
 
 You'll get a project created that looks like this:<br>
 
